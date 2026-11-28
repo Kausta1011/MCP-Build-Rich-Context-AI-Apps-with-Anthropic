@@ -1,0 +1,6 @@
+anthropic
+arxiv
+python-dotenv
+mcp[cli]<2
+nest_asyncio
+ipykernel
